@@ -1,12 +1,12 @@
 {
- "ran_at": "2026-12-25T13:23:48.850Z",
+ "ran_at": "2026-12-25T19:38:57.978Z",
  "sources": [
   {
    "key": "linuxdo",
    "name": "LINUX DO 福利羊毛",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 401"
+   "ok": true,
+   "count": 28,
+   "error": ""
   },
   {
    "key": "v2ex",
@@ -53,6 +53,611 @@
  ],
  "items": [
   {
+   "title": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 心情好了很多",
+   "link": "https://linux.do/t/topic/3431484",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "和平的ai路由小站 - AI API Gateway",
+   "link": "https://api.wanai8.com/v1",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "关于 Google AI Pro 首季优惠（$4.99/月）（被多次举报）",
+   "link": "https://linux.do/t/topic/3431474",
+   "summary": "",
+   "category": "会员订阅",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "BUG？大陆驾照开bybit虚拟卡开到澳大利亚卡！",
+   "link": "https://linux.do/t/topic/3431470",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "送一个GPT TEAM八折码(无)",
+   "link": "https://linux.do/t/topic/3431403",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "已薅4个 实测白嫖 Northwest 首年免费 .com 域名 + 美区虚拟号+域名邮箱（Muse & 手搓双方案避坑）",
+   "link": "https://linux.do/t/topic/3431242",
+   "summary": "",
+   "category": "免费白嫖",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "圣诞节后福利第一波（第三波吧） 0.01倍率的6.3 astra ，开了fast看看快不快些",
+   "link": "https://linux.do/t/topic/3431236",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "EPIC喜+1 | 假日特卖第10款免费领取《死亡循环》【仅24小时】【截止至12月27日0点】",
+   "link": "https://linux.do/t/topic/3431223",
+   "summary": "",
+   "category": "游戏",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "DEATHLOOP",
+   "link": "https://store.steampowered.com/app/1252330/DEATHLOOP/",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "【Epic喜加一 12/26】《死亡循环》",
+   "link": "https://linux.do/t/topic/3431193",
+   "summary": "",
+   "category": "游戏",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "ChatGPT Business 标准 1 席位，首月 $0！",
+   "link": "https://linux.do/t/topic/3431161",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限",
+   "link": "https://linux.do/t/topic/3431095",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "南京银行20支付宝红包",
+   "link": "https://linux.do/t/topic/3430807",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "Team这个免费一个月活动能持续多久",
+   "link": "https://linux.do/t/topic/3430798",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "美团升杯券还有12个",
+   "link": "https://linux.do/t/topic/3430785",
+   "summary": "",
+   "category": "低价优惠",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖",
+   "link": "https://linux.do/t/topic/3430551",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "LINUX DO CDK",
+   "link": "https://cdk.linux.do/receive/5ceb2234-9d51-4b6d-938a-03c4843bb6c5",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "网易云7天会员vip",
+   "link": "https://linux.do/t/topic/3430539",
+   "summary": "",
+   "category": "会员订阅",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "zcode鸡蛋又来了，按照惯例应该是限量的，速度领",
+   "link": "https://linux.do/t/topic/3430512",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "🚨 ChatGPT Business 首月 0 刀的官方优惠链接又来了！",
+   "link": "https://linux.do/t/topic/3430427",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "ZCode 鸡蛋又来了",
+   "link": "https://linux.do/t/topic/3430372",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "上线领1亿智谱glm-5.4了",
+   "link": "https://linux.do/t/topic/3430364",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "zcode的weekend 福利 1亿glm5.4抓紧领",
+   "link": "https://linux.do/t/topic/3430360",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "腾讯活动参赛有机会领100亿token",
+   "link": "https://linux.do/t/topic/3430239",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "GPT Business 白嫖一个月",
+   "link": "https://linux.do/t/topic/3430237",
+   "summary": "",
+   "category": "免费白嫖",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "【Emrank 公益】圣诞小福利",
+   "link": "https://linux.do/t/topic/3430212",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "GPTplus试用/免费一月支付成功",
+   "link": "https://linux.do/t/topic/3430189",
+   "summary": "",
+   "category": "其他",
+   "source_key": "linuxdo",
+   "date": null,
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "[开源] kiro 掉 claude 模型 改了几天的 Kiro 反代，多号连跑 30 多小时没掉，缓存 90%或者自定义",
+   "link": "https://www.v2ex.com/t/1267707#reply0",
+   "summary": "",
+   "category": "其他",
+   "source_key": "v2ex",
+   "date": "2026-12-25T14:50:14.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "$V2EX 龙虎榜",
+   "link": "https://www.v2ex.com/t/1267703#reply0",
+   "summary": "",
+   "category": "其他",
+   "source_key": "v2ex",
+   "date": "2026-12-25T14:30:21.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "独立开发者做了个给中小企业建独立站的服务，价格公开，聊聊为什么这么定",
+   "link": "https://www.v2ex.com/t/1267699#reply1",
+   "summary": "",
+   "category": "其他",
+   "source_key": "v2ex",
+   "date": "2026-12-25T13:46:21.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "[推广] Infini 圣诞跨年活动（免费开卡 + AI 返现 30%-50% + 晒单抽 $20），走 AFF 返一半佣金合计到手 $15",
+   "link": "https://www.v2ex.com/t/1267698#reply0",
+   "summary": "",
+   "category": "其他",
+   "source_key": "v2ex",
+   "date": "2026-12-25T13:35:33.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "圣诞元旦 85 折优惠， 高质量独享 IP 节点订阅，全年最大优惠",
+   "link": "https://www.v2ex.com/t/1267697#reply0",
+   "summary": "",
+   "category": "会员订阅",
+   "source_key": "v2ex",
+   "date": "2026-12-25T13:34:12.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "注册送 150 张 GPT 生图，每天签到送额度，不降智的性价比中转站，评论 ID 再送 100 张",
+   "link": "https://www.v2ex.com/t/1267412#reply8",
+   "summary": "",
+   "category": "其他",
+   "source_key": "v2ex",
+   "date": "2026-12-24T16:37:43.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "评论抽奖+卖掉自家种的安吉白茶（绿茶）",
+   "link": "https://www.v2ex.com/t/1267363#reply18",
+   "summary": "",
+   "category": "其他",
+   "source_key": "v2ex",
+   "date": "2026-12-24T10:55:29.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "[推广] TokenLite：GPT 0.05x、国模 $0.02/次、Claude 满血不降智，新用户回帖送 ¥10",
+   "link": "https://www.v2ex.com/t/1267289#reply65",
+   "summary": "",
+   "category": "其他",
+   "source_key": "v2ex",
+   "date": "2026-12-24T07:02:29.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "阿里云深圳使用20天体验",
+   "link": "https://www.nodeseek.com/post-1157485-1",
+   "summary": "",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:38:44.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "【速薅】免费领 格鲁吉亚 长期保号eSIM，每年3块钱。",
+   "link": "https://www.nodeseek.com/post-1157484-1",
+   "summary": "免费领格鲁吉亚长期保号eSIM🧵Cellfie标准号码0拉里，开启保号后0.10拉里/月，一年1.2拉里，约3.11元。需要准备：护照、邮箱、Visa/Mastercard；国行手机需eSIM转换卡。我用的iPhone自带Esim功能。注册地址：https://cellfie.ge/en1️⃣选号打开官网点Buy",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:35:19.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "【NQ】ppf sg 创始人留档",
+   "link": "https://www.nodeseek.com/post-1157483-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m61.13.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[0",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:32:09.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "大家订机票一般用什么？",
+   "link": "https://www.nodeseek.com/post-1157482-1",
+   "summary": "渠道不一样出的方案也好不一样，有的OTA会给一些不寻常的转机方案。只不过现在机建燃油高花活少。",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:30:09.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "电影票抽奖！（假的）",
+   "link": "https://www.nodeseek.com/post-1157481-1",
+   "summary": "电影《为你写诗》2027年6月15日震撼上映！现抽取8000张线上观看电影票！2027年6月1日开奖！评论区回复格式：电影票抽取，MJJXXX号，在XXXX年XX月XX日抽取电影票，个人识别号：XXXXXXXXXXXXXXXX。ps：如果抽奖者非自然动物生物，请把个人识别号改成1234开头。",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:28:54.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "招商银行今起免收境内外币转账费用",
+   "link": "https://www.nodeseek.com/post-1157480-1",
+   "summary": "自2026年12月24日起，招商银行全行免收通过境内外币支付系统处理的境内外币转账的手续费和电讯费。若收款行未加入境内外币支付系统，或收款行已加入境内外币支付系统但未接入此币种，汇款需经其他方式完成，须按跨境汇款收费标准受理。注：境内外币支付系统仅在工作日工作时段可处理交易，支持币种为HKD,GBP,EUR,JPY",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:28:45.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "发现legand家五毛钱的US小鸡竟如此丝滑",
+   "link": "https://www.nodeseek.com/post-1157479-1",
+   "summary": "",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:28:29.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "收CCS特价款",
+   "link": "https://www.nodeseek.com/post-1157478-1",
+   "summary": "Specials-LEB/LET4GBRAMVPS硬盘好像是100G的这款出的私信，要落山鸡的",
+   "category": "低价优惠",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:17:13.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "x疑问",
+   "link": "https://www.nodeseek.com/post-1157477-1",
+   "summary": "老版1979.9try/年的X蓝v哪个版本可以刷出来我用12.31无法登陆版本更低的能登陆但是订阅一直刷新中还有就是GrokBot真的每个月都有额度",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:16:27.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "Tibo 圣诞不reset 有多自信",
+   "link": "https://www.nodeseek.com/post-1157476-1",
+   "summary": "rt",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:15:17.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "Claude开Pro就弹KYC  没招了",
+   "link": "https://www.nodeseek.com/post-1157474-1",
+   "summary": "大家好，新手想问一下大佬们，目前在开通Claude的订阅不弹KYC的环境大致是怎么样的？最近想试试Claude，正常使用free套餐期间已经用了四天左右本来打算养一个星期再试试的，没忍住还是开了Pro开完就弹了kyc（Persona）没做什么环境手机就开了个节点走规则模式直接走的GooglePlay付款完就弹出来了",
+   "category": "会员订阅",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:14:09.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "「NQ+TQ」蓬蓬粉cores创死人sg",
+   "link": "https://www.nodeseek.com/post-1157473-1",
+   "summary": "NodeQuality测评💻基本信息🎬IP质量🌐网络质量📍回程路由分项原图：硬件｜IPv4质量｜IPv6质量｜IPv4网络｜IPv6网络TcpQuality测评IPv4回程IPv4大包回程IPv6回程UDP回程教育网回程国际互联单线程测速报告链接：https://tcpquality.ibsgss.uk/r",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:13:21.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "我也想买那个75刀25个的家宽了，那个👴🏻推荐的，有人拼节点吗",
+   "link": "https://www.nodeseek.com/post-1157472-1",
+   "summary": "如题https://bartproxies.com/",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:12:48.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "288出 ppf sg创始人套餐",
+   "link": "https://www.nodeseek.com/post-1157471-1",
+   "summary": "总价288溢价46包push",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:12:23.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "【IQ】Novixlink LAX-BGP Lite 轻量版 $5.99CAD/m 留档",
+   "link": "https://www.nodeseek.com/post-1157470-1",
+   "summary": "IPv4IPv6",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:09:54.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "ChatGPT现在没法提前长链接了吗",
+   "link": "https://www.nodeseek.com/post-1157469-1",
+   "summary": "如题，今天让ai帮我操作一下试了，发现失败了，是我方法不对吗",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:08:45.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "wawo的那个新站的Pro套餐真的能三网优化吗，好心动",
+   "link": "https://www.nodeseek.com/post-1157468-1",
+   "summary": "想剁手了，KFC给我干进去几百块了，有点后悔了看到这个又心动了",
+   "category": "会员订阅",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:08:21.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "claude 刚装上就要人脸验证，这么邪门吗",
+   "link": "https://www.nodeseek.com/post-1157467-1",
+   "summary": "claude刚装上就要人脸验证，这么邪门吗，还是越南干净ip",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:07:04.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "脱敏什么意思",
+   "link": "https://www.nodeseek.com/post-1157466-1",
+   "summary": "那个喜鹊脱敏什么意思，这个有啥用呀",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:06:59.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
+   "title": "我实在想不到触摸屏 MacBook 有什么应用场景",
+   "link": "https://www.nodeseek.com/post-1157465-1",
+   "summary": "完全get不到有什么可以用到的地方，而且会留下指纹",
+   "category": "其他",
+   "source_key": "nodeseek",
+   "date": "2026-12-25T19:06:57.000Z",
+   "expires_at": null,
+   "first_seen": "2026-12-25T19:38:57.978Z",
+   "is_new": true
+  },
+  {
    "title": "codex 自建池｜省心、省钱又放心",
    "link": "https://www.v2ex.com/t/1267647#reply0",
    "summary": "",
@@ -61,7 +666,7 @@
    "date": "2026-12-25T09:07:21.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "[ SuhubAI ] Claude、GPT、Deepseek 低至 1 折，还送鸡蛋",
@@ -72,7 +677,7 @@
    "date": "2026-12-25T08:11:27.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "注册注销税务代理及代理记账推广",
@@ -83,7 +688,7 @@
    "date": "2026-12-25T07:52:49.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "NOA-AI 中转站：全单渠道拆分 + Dubias 指纹验真 + 实测高缓存记录",
@@ -94,7 +699,7 @@
    "date": "2026-12-25T07:25:57.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "无限量免费使用 gpt-6.3-astra",
@@ -105,7 +710,7 @@
    "date": "2026-12-25T06:57:32.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "We are a company based in China, looking to buy:",
@@ -116,7 +721,7 @@
    "date": "2026-12-25T06:13:40.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Claude 当监工，GPT 当力工：分享一下我最近用 AI 写代码的方式",
@@ -127,7 +732,7 @@
    "date": "2026-12-25T05:49:02.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "[圣诞送码] 自己做了个 AI 生图站，几分钱一张，给 V 友发点兑换码",
@@ -138,7 +743,7 @@
    "date": "2026-12-25T05:36:32.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Shirone 白音圣诞活动，送点 API 额度 🎄",
@@ -149,7 +754,7 @@
    "date": "2026-12-25T05:28:07.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
@@ -160,18 +765,7 @@
    "date": "2026-12-25T00:49:23.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "注册送 150 张 GPT 生图，每天签到送额度，不降智的性价比中转站，评论 ID 再送 100 张",
-   "link": "https://www.v2ex.com/t/1267412#reply7",
-   "summary": "",
-   "category": "其他",
-   "source_key": "v2ex",
-   "date": "2026-12-24T16:37:43.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "女朋友每次过节都找我要花，于是我给她做了个网站",
@@ -182,18 +776,7 @@
    "date": "2026-12-24T15:30:48.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "评论抽奖+卖掉自家种的安吉白茶（绿茶）",
-   "link": "https://www.v2ex.com/t/1267363#reply15",
-   "summary": "",
-   "category": "其他",
-   "source_key": "v2ex",
-   "date": "2026-12-24T10:55:29.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "纯血 ultra 20x 号池中转",
@@ -204,7 +787,7 @@
    "date": "2026-12-24T09:43:55.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "[推广] llmroutes 国模站-公益+商业，在这乱世之中，我只想老实本分的守着一片净地",
@@ -215,18 +798,7 @@
    "date": "2026-12-24T08:47:07.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "[推广] TokenLite：GPT 0.05x、国模 $0.02/次、Claude 满血不降智，新用户回帖送 ¥10",
-   "link": "https://www.v2ex.com/t/1267289#reply63",
-   "summary": "",
-   "category": "其他",
-   "source_key": "v2ex",
-   "date": "2026-12-24T07:02:29.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "[Matrix AI] 圣诞来给佬友发鸡蛋！自研 AI 中转站，注册回帖送 20 元 | 最高 80 元",
@@ -237,7 +809,7 @@
    "date": "2026-12-24T03:29:35.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "[自营 API 中转站] V 友们来领鸡蛋了，免费领取体验额度！",
@@ -248,227 +820,7 @@
    "date": "2026-12-24T02:20:23.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "Nodeseek Duo这款插件的“相似帖子”功能会消耗搜索次数吗",
-   "link": "https://www.nodeseek.com/post-1156755-1",
-   "summary": "昨天我发现100次被用完了不能搜索头一次知道搜索有上限~",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:23:44.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "我是 opencode go 的优质用户",
-   "link": "https://www.nodeseek.com/post-1156754-1",
-   "summary": "没有灵感，闲置着（不共享，自用，谢谢）",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:23:41.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "Gpt team 拼车，长期稳定 85/人 全程质保",
-   "link": "https://www.nodeseek.com/post-1156753-1",
-   "summary": "Gptteam拼车，长期稳定85/人全程质保，可走中介，也可➕Q610469502",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:23:32.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "出Radonet 软银 $120刀年付",
-   "link": "https://www.nodeseek.com/post-1156752-1",
-   "summary": "+6888支持中介，费用自担",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:23:16.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "不懂就问，DMIT小鸡的剩余价值在哪去看？",
-   "link": "https://www.nodeseek.com/post-1156751-1",
-   "summary": "我在dmit后台看了半天，也看不见在别的ds朋友帖子里截图的那种剩余价值呢？望大佬教教",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:23:11.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "拿台新加坡的鸡试了下 Tsubasa，顺便验证到底有多费流量",
-   "link": "https://www.nodeseek.com/post-1156750-1",
-   "summary": "这两天看到不少人都在推Tsubasa，基本每次刷x都会看到手里正好有台新加坡小鸡，联通过去三四百ms，比我美西的鸡还高一倍有余，拿它做实验再合适不过了。我平时一直用的Snell，图它能效方面控制的比较好，下午的时候套了层Tsubasa，打开了几个网页，体感确实感觉快了不少。想着既然都折腾了，干脆把hy2和tuic也",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:22:51.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "收一台RENET hinet 2.5美元款",
-   "link": "https://www.nodeseek.com/post-1156748-1",
-   "summary": "想出的私信联系我",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:22:26.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "笑死了，到底是哪个人才想出来的奇思妙想",
-   "link": "https://www.nodeseek.com/post-1156747-1",
-   "summary": "自己把黄果拉出来后发现了很多神人片子https://hg.guangdong.cv/hgtest/#/v/6174/2蚌埠住了",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:22:19.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "40收个nnb/nobrand沪港23月付200m300g自带前置款",
-   "link": "https://www.nodeseek.com/post-1156746-1",
-   "summary": "",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:21:36.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "【NQ留档】Panstar UK Lite 圣诞节活动中奖款 0.99U / M",
-   "link": "https://www.nodeseek.com/post-1156744-1",
-   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m87.86.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[0",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:20:33.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "收一个咕咕云 ggy 沪日 ix 月300G以上的",
-   "link": "https://www.nodeseek.com/post-1156743-1",
-   "summary": "收一个咕咕云ggy沪日ix月300G以上的",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:19:53.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "用sub2api共享gpt一定要开启webscoket",
-   "link": "https://www.nodeseek.com/post-1156741-1",
-   "summary": "开启webscoket后流量省了很多，没开的时候每次对话都会把之前的全部信息上传一遍，开启ws后只发增量",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:18:54.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "【车找人0/2】Surge iOS 永久车位，110/人",
-   "link": "https://www.nodeseek.com/post-1156740-1",
-   "summary": "SurgeiOS车找人。价格：110元/人车位：剩余2位正版授权，一人一设备不乱踢人，不超售，25号刚开仅限自用，禁止转卖",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:18:40.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "人找车 jp线路机",
-   "link": "https://www.nodeseek.com/post-1156739-1",
-   "summary": "求个jp线路机，个人轻量ai，浏览网页使用，双向200G，联通➕移动，vless+reality交付？",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:18:11.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "cstonecloud怎么样啊？",
-   "link": "https://www.nodeseek.com/post-1156738-1",
-   "summary": "我看着很便宜，有人买过吗？",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:18:10.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "【测试留档】TAXI SG NTT ISP 10$",
-   "link": "https://www.nodeseek.com/post-1156737-1",
-   "summary": "📝概览📌套餐详情💻CPU🧠内存💾存储📊流量🚀带宽🌐IP💰价格2核心2GB25GB8TB/月1000Mbps端口IPv4$10/月AFF：VPS.TAXI监控频道：大肥鱼监控该产品系列已加入监控列表，欢迎使用监控订阅补货通知。🔧硬件测试YABS展开：YABS完整原始输出BasicSystemInf",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:17:53.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "naranja 圣诞节限时抢购帖",
-   "link": "https://www.nodeseek.com/post-1156736-1",
-   "summary": "4GB内存+75GBNVMeRAID10—每年仅需29欧元！规格详情CPU2个虚拟CPU—AMDEPYC7452内存4GB存储75GBNVMeRAID10网络1Gbps端口流量每月10TBIPv4包含1个专用IPv4地址IPv6可按需申请获取免费的/64IPv6子网（不自动分配）。位置荷兰阿姆斯特丹虚拟化KVM（完",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:16:34.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "佬们，预算600一年，有推荐的亚太线路鸡吗？",
-   "link": "https://www.nodeseek.com/post-1156735-1",
-   "summary": "华南电信用户找麻了，翻了好多也没找到合适的",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:16:17.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "中转站的seedance2.5 低价是怎么来的",
-   "link": "https://www.nodeseek.com/post-1156734-1",
-   "summary": "有没有源头商家来勾兑一下",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:16:17.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
-  },
-  {
-   "title": "【出】总价80出ppf lift s2 三网优化300M端口 500G流量",
-   "link": "https://www.nodeseek.com/post-1156733-1",
-   "summary": "RT，总价80包push出，口令红包交易月付5.49usd,可升级年付49.5usd马上到期，记得续费！",
-   "category": "其他",
-   "source_key": "nodeseek",
-   "date": "2026-12-25T13:16:09.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "老牌磁盘空间分析工具 WizTree，14年后终于凑齐了 Windows、macOS 和 Linux 版本",
@@ -479,7 +831,7 @@
    "date": "2026-12-25T07:55:43.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "紧急！ZeroTier 官方遭黑客入侵，控制器密钥可能泄露，官方建议用户重建网络",
@@ -490,7 +842,7 @@
    "date": "2026-12-25T06:23:25.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Android ADM Pro v14.0.45 专业直装版",
@@ -501,7 +853,7 @@
    "date": "2026-12-25T09:44:01.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "360极速浏览器X v23.1.1341.64 便携版",
@@ -512,7 +864,7 @@
    "date": "2026-12-25T09:26:28.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "PlayerFab Ultra HD Player(蓝光高清播放器) v7.0.7.0 高级版",
@@ -523,7 +875,7 @@
    "date": "2026-12-25T09:21:01.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "AnLink(投屏镜像工具) v4.0.4 官方版",
@@ -534,7 +886,7 @@
    "date": "2026-12-25T09:04:29.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Rustyfiles(文件管理器) 1.3.4 便携版",
@@ -545,7 +897,7 @@
    "date": "2026-12-25T08:59:26.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Android XPlayer v3.0.2 修改版",
@@ -556,7 +908,7 @@
    "date": "2026-12-25T06:43:32.000Z",
    "expires_at": null,
    "first_seen": "2026-12-25T13:23:48.850Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "[出租] 泰国实体 Mac mini M4 16GB，整机独享，600 元/月",
@@ -658,14 +1010,14 @@
    "is_new": false
   },
   {
-   "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
-   "link": "https://www.v2ex.com/t/1267112#reply23",
+   "title": "ChatGPT",
+   "link": "https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H",
    "summary": "",
    "category": "其他",
-   "source_key": "v2ex",
-   "date": "2026-12-23T16:36:21.000Z",
+   "source_key": "linuxdo",
+   "date": null,
    "expires_at": null,
-   "first_seen": "2026-12-25T05:19:44.603Z",
+   "first_seen": "2026-12-24T22:37:34.688Z",
    "is_new": false
   },
   {
@@ -908,50 +1260,6 @@
    "date": "2026-12-24T00:49:12.000Z",
    "expires_at": null,
    "first_seen": "2026-12-24T08:31:51.271Z",
-   "is_new": false
-  },
-  {
-   "title": "做了个网站 RemodelDream：拍一张自家房间的照片，先看看装修完大概什么样",
-   "link": "https://www.v2ex.com/t/1267100#reply0",
-   "summary": "",
-   "category": "其他",
-   "source_key": "v2ex",
-   "date": "2026-12-23T14:44:00.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-23T18:51:01.240Z",
-   "is_new": false
-  },
-  {
-   "title": "PPFlight 洛杉矶 US.LAX02 三网优化 大量补货",
-   "link": "https://www.v2ex.com/t/1267088#reply0",
-   "summary": "",
-   "category": "其他",
-   "source_key": "v2ex",
-   "date": "2026-12-23T13:41:06.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-23T18:51:01.240Z",
-   "is_new": false
-  },
-  {
-   "title": "https://xapis.fyi/ llms.txt",
-   "link": "https://www.v2ex.com/t/1267086#reply0",
-   "summary": "",
-   "category": "其他",
-   "source_key": "v2ex",
-   "date": "2026-12-23T13:22:10.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-23T18:51:01.240Z",
-   "is_new": false
-  },
-  {
-   "title": "[推广] 朋友家里种的广西融安脆蜜金桔熟了，现摘现发，给 V 友分享下（多图）",
-   "link": "https://www.v2ex.com/t/1267078#reply0",
-   "summary": "",
-   "category": "其他",
-   "source_key": "v2ex",
-   "date": "2026-12-23T12:15:33.000Z",
-   "expires_at": null,
-   "first_seen": "2026-12-23T18:51:01.240Z",
    "is_new": false
   },
   {
